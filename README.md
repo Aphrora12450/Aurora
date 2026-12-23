@@ -1,4 +1,4 @@
-# Aurora
+﻿# Aurora
 
 国服 Dalamud 插件合集，由 Aphrora12450 维护。四个修改版插件统一在本仓库的 Release 中发布，源码分别保留在各自的 Fork 仓库中。
 
@@ -20,7 +20,7 @@ https://raw.githubusercontent.com/Aphrora12450/Aurora/main/pluginmaster.json
 |---|---|---|---|
 | HousingPos—Aurora | 1.3.3.0 | [Aphrora12450/HousingPos](https://github.com/Aphrora12450/HousingPos) | `HousingPos-v1.3.3.0.zip` |
 | Burning Down the House—Aurora | 1.7.4.3 | [Aphrora12450/BDTHPlugin](https://github.com/Aphrora12450/BDTHPlugin) | `BDTHPlugin-v1.7.4.3.zip` |
-| MakePlace Plugin—Aurora | 3.7.4.0 | [Aphrora12450/MakePlacePlugin](https://github.com/Aphrora12450/MakePlacePlugin) | `MakePlacePlugin-v3.7.4.zip` |
+| MakePlace Plugin—Aurora | 3.7.4.1 | [Aphrora12450/MakePlacePlugin](https://github.com/Aphrora12450/MakePlacePlugin) | `MakePlacePlugin-v3.7.4.1.zip` |
 | Ice's Cosmic Exploration CN-1223 | 1.0.0.7 | [Aphrora12450/Ices-Cosmic-Exploration](https://github.com/Aphrora12450/Ices-Cosmic-Exploration) | `Ices-Cosmic-Exploration-1.0.0.7-zh-CN-CN-1223.zip` |
 
 ## 插件说明
